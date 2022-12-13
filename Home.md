@@ -8,4 +8,4 @@ Edak Engine is currently in an alpha state. **This means any information you see
 Edak Engine doesn't have any sort of built-in editors for assisting in making scripts or anything like that, it's meant to be pure hscript. There are currently no plans to make editors for the engine.
 
 # Do me a favor
-If you use edak engine and encounter any bugs, please tell me in the issues.
+If you use edak engine and encounter any bugs, please tell me in the issues or the [discord](https://discord.gg/AnmsVxDy79).
