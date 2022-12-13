@@ -6,3 +6,6 @@ Here, you can learn how to create mods using edak engine hscript.
 Edak Engine is currently in an alpha state. **This means any information you see in this wiki isn't final and is subject to change at anytime.** Same goes for the functionality of Edak Engine itself.
 
 Edak Engine doesn't have any sort of built-in editors for assisting in making scripts or anything like that, it's meant to be pure hscript. There are currently no plans to make editors for the engine.
+
+# Do me a favor
+If you use edak engine and encounter any bugs, please tell me in the issues.
