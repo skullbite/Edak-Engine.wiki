@@ -4,7 +4,7 @@ There are a few different types of scripts you can use across edak engine, below
 
 ```hx
 function create() {
-    // required function that lets you make your character, if there's an error it defaults to bf
+    // required function that lets you make your character, if there's an error, it defaults to bf
 }
 
 function update(elpased) {
@@ -13,6 +13,32 @@ function update(elpased) {
 
 function dance() {
     // custom dance function, overrides default dance if set
+}
+```
+
+## Stage
+
+```hx
+function create() {
+    // required function that lets you construct your stage, if there's an error, the default stage will be loaded instead
+}
+
+function reposCharacters() {
+    // allows you to reposition characters as you please
+    // bf, gf and dad are available "PlayState.boyfriend", "PlayState.gf", "PlayState.dad"
+}
+
+function stepHit(step) {
+    // called from the PlayState when a step is hit
+    // great for dancing bg characters
+}
+
+function beatHit(beat) {
+    // called from the PlayState when a beat is hit
+}
+
+function update(elapsed) {
+    // blah blah blah, called every frame
 }
 ```
 
@@ -37,6 +63,7 @@ function finish() {
 ```
 
 ## Song Script (yeah it's kinda like psych engine shut up)
+
 ```hx
 /* nothing in this script type is required */
 function onCreate() {
