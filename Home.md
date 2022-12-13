@@ -1,6 +1,6 @@
 Welcome to the Edak-Engine wiki!
 
-Here you can learn how to create mods using edak engine hscript.
+Here, you can learn how to create mods using edak engine hscript.
 
 # Disclaimer
 Edak Engine is currently in an alpha state. **This means any information you see in this wiki isn't final and is subject to change at anytime.** Same goes for the functionality of Edak Engine itself.
