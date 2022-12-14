@@ -1,3 +1,5 @@
+> [Empty Dialogue Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#dialogue) - [Example Dialogue Script](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/dialogue/senpai)
+
 Dialogue scripts are used to make dialogue boxes.
 
 ## How to use
@@ -13,7 +15,7 @@ Dialogue scripts must be structured like this `dialogue/<boxname>/init.hx`. You 
 ## Portraits
 `dia.portraits` is a map for sprites that are used in dialogue.
 
-You can set portraits by using `dia.portraits["namehere"] = new FlxSprite()` and setting sprite the sprite properties.
+You can set portraits by using `dia.portraits["namehere"] = new FlxSprite();` and setting sprite the sprite properties.
 
 ## Portrait Animations
 There are a few animations you can add to your portrait sprites to make them move during dialogue.
