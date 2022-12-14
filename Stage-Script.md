@@ -1,0 +1,1 @@
+> [Empty Stage Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#stage) - [Example Stage Script](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/stages/stage)
