@@ -12,7 +12,7 @@ vars["foo"] = "bar";
 vars["cool"] = "swag";
 ```
 
-## `FlxSprite#makeGraphic` doing nothing.
+## `FlxSprite#makeGraphic` Doing Nothing
 No understood reason for why this happens. The workaround is after running the function, to set the sprites height and width properties manually.
 
 ```hx
