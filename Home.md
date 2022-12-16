@@ -9,7 +9,7 @@ Edak Engine doesn't have any sort of built-in editors for assisting in making sc
 
 # Building
 > Before you actually read the build instructions linked below, note the following:
-> - You do not need to install the `polymod` or `newgrounds` library to build Edak Engine, but you will need to install the `yaml` library.
+> - You do not need to install the `polymod` or `newgrounds` libraries to build Edak Engine, but you will need to install the `yaml` library.
 > - Although the guide tells you to use Haxe 4.1.5, [install the latest version of Haxe instead](https://haxe.org/download/).
 
 [FNF Build Instructions](https://github.com/FunkinCrew/Funkin#build-instructions) 
