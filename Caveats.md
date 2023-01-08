@@ -1,24 +1,11 @@
 Unfortunately there are quite a few things that can't be done in hscript the same way they can be done in haxe.
 This page is here to tell you what a few of those observed things are and how they can be worked around.
 
-## Variables
-Since hscript doesn't get stored in memory to run, you can't make persistent variables using `var`. The edak solution to this is rather simple. Most script types come with the `vars` property, which is a map that can store your variables persistently.
-```hx
-// these will only be available in the function you run them in.
-var foo = "bar";
-var cool = "swag";
-// these will work any function in your script.
-vars["foo"] = "bar";
-vars["cool"] = "swag";
-```
-
-## `FlxSprite#makeGraphic` Doing Nothing
-No understood reason for why this happens. The workaround is after running the function, to set the sprites height and width properties manually.
-
+## `FlxSprite#makeGraphic` Doesn't appear
+No understood reason for why this happens. If you're adding a color, you have to set it as a property instead of a function argument.
 ```hx
 var coolSprite = new FlxSprite().makeGraphic(27, 27);
-coolSprite.width = 27;
-coolSprite.height = 27;
+coolSprite.color = 0x000000;
 ```
 
 ## Enum Types Don't Work
@@ -26,13 +13,13 @@ Enum types aren't supported in hscript and there is no workaround for this. This
 
 
 ## `import` Doesn't Work
-The `import` statement isn't supported in hscript. Edak has a workaround function for that achieves the same effect: `importLib` which imports the requested module for use in your script.
+While the `import` keyword is supported, some modules won't import properly with it. Edak has a backup function which should work in this case: `importLib`.
 
 ```hx
-// using this in hscript might just make your script not run at all
-import flixel.FlxBasic;
-// this works
-importLib("flixel.FlxBasic");
+// if this isn't working
+import flixel.group.FlxTypedGroup;
+// try this
+importLib("flixel.group.FlxTypedGroup");
 ```
 If you'd like to import a module under an alias name (like `as`), you can add a second arg to the function to rename it. (i.e `importLib("flixel.FlxBasic", "BasicButAwesome");`) If a module is already imported to your script and you try to import it again, it won't import anything. Same with importing non-existent modules.
 
