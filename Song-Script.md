@@ -11,6 +11,18 @@ You can place a song exclusive script in `assets/data/<songname>/<yourcoolscript
 - `Paths`: The global paths instance.
 - `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-function.
 
+## Game variables
+There are a few variables in the PlayState that can be useful in your song script depending on what you're looking to achieve.
+
+- `game.moveHealthIcons`: Bool, if false, the health icons won't follow the health bar.
+- `game.bopHealthIcons`: Bool, if false, the health icons won't bop.
+- `game.moveCamera`: Bool, if false, the camera won't move with each `mustHitSection`.
+- `game.forceCutscene`: Bool, if true, the game will show song cutscenes, even if not in story mode.
+- `game.disableInput`: Bool, if true, the player inputs will be disabled.
+- `game.bopSpeed`: Int, bumps the camera every X beats. (default: 4)
+- `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
+- `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
+
 ## Callbacks (All Optional)
 - `onCreate()`: Called after all song scripts are loaded.
 - `onCutscene()`: Called if available in any script and the game is in story mode. If you use this function in your script, you'll have to call `game.startCountdown()`.
