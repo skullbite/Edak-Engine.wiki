@@ -18,7 +18,7 @@ Make your sprites and add them via `stage.add`,
 
 `stage.defaultCamZoom`: A float value for how zoomed in the camera is on your stage.
 
-`stage.cameraDisplace`: An XY pair accessible via `cameraDisplace.x` and `cameraDisplace.y` that changes where the camera starts at on your stage.
+`stage.cameraDisplace`: An XY pair accessible via `stage.cameraDisplace.x` and `stage.cameraDisplace.y` that changes where the camera starts at on your stage.
 
 `Paths`: A custom paths instance that only reads for files inside the `<stagenamehere>` directory.
 
