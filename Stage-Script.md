@@ -5,7 +5,7 @@ Stage scripts are used to create stages.
 ## How to use
 Make a stage script at `assets/stages/<stagenamehere>/init.hx`, you can also put your stage assets in this directory.
 
-Make your sprites and add them via `stage.add`,
+Make your sprites and add them via `stage.add`.
 
 ## Variables
 - `stage`: The current stage class (an extended `FlxTypedGroup`). Used to edit your stage.
