@@ -26,10 +26,10 @@ Make your sprites and add them via `stage.add`,
 
 ## Callbacks
 
-#### Required:
+### Required
 `create()`: This is where you actually create all your stage variables.
 
-#### Optional:
+### Optional
 `reposCharacters()`: A function called after bf (`PlayState.boyfriend`), gf (`PlayState.gf`) and dad (`PlayState.dad`) are created, use this function to reposition your characters.
 
 `stepHit(step:Int)`: Called every time a step is hit from the PlayState. Good for making background characters bop.
