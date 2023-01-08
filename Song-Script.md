@@ -4,6 +4,7 @@ A script that runs whenever the PlayState is active.
 
 ## How to use
 You can make a global script by making a script at `assets/scripts/<yourcoolscriptname>.hx`. 
+
 You can place a song exclusive script in `assets/data/<songname>/<yourcoolscriptname>.hx`.
 
 ## Variables
