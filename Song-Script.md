@@ -12,7 +12,7 @@ You can place a song exclusive script in `assets/data/<songname>/<yourcoolscript
 - `Paths`: The global paths instance.
 - `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-function.
 
-## Game variables
+## Useful game variables
 There are a few variables in the PlayState that can be useful in your song script depending on what you're looking to achieve.
 
 - `game.moveHealthIcons`: Bool, if false, the health icons won't follow the health bar.
