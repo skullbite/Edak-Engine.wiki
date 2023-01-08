@@ -28,6 +28,7 @@ create() {
 
 ### Optional
 - `createPost()`: Called after the class is created.
+- `preLine(portrait:String, textLine:String)`: Called before the next line plays.
 - `update(elapsed:Float)`: Called every frame.
 - `finish()`: Called when the dialogue complete or the player skips it early. If you use this callback you'll need to call the ending code: `dia.finishCallback();dia.kill();`.
 
