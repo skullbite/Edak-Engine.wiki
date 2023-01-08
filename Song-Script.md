@@ -1,6 +1,6 @@
 > [Empty Song Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#song-script-yeah-its-kinda-like-psych-engine-shut-up) - [Example Song Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/preload/data/thorns/cutscene.hx)
 
-A song script runs whenever the PlayState is active.
+A script runs whenever the PlayState is active.
 
 ## How to use
 You can make a global script by making a script at `assets/scripts/<yourcoolscriptname>.hx`. 
