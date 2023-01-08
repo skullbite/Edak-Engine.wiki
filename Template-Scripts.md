@@ -57,6 +57,11 @@ function createPost() {
     // called after the dialogue class is initiated
 }
 
+function preLine(portrait:String, ?nextLine:String) {
+   // called before the next text line starts
+   // nextLine could be null if it's at the end of the dialogue
+}
+
 function update(elapsed:Float) {
     // called every frame
 }
