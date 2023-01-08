@@ -3,17 +3,28 @@
 Dialogue scripts are used to make dialogue boxes.
 
 ## How to use
-Dialogue scripts must be structured like this `dialogue/<boxname>/init.hx`. You can also place your box assets in the `<boxname>` folder.
+Make a dialogue script at `assets/dialogue/<boxname>/init.hx`, you can also place your box assets in the `<boxname>` folder.
 
 ## Variables
 - `dia`: The current dialogue class, used to edit the dialogue box.
+- `dia.portraits`: A `Map` that holds portraits for all dialogue characters.
+- `dia.speakTxt`: The `FlxTypedText` instance that read out the dialogue.
+- `dia.groupTxt`: A `FlxTypedGroup` containing the `speakTxt`. Really only added to used for the drop shadow text in week 6.
+- `dia.box`: A null `FlxSprite` that is meant to be defined in the `create()` callback. If it's null after create is complete, the dialogue instance will close itself. If you really don't need a box sprite, you can set it to the bare minimum as shown below:
+```hx
+import flixel.FlxSprite;
+
+create() {
+    dia.box = new FlxSprite();
+}
+```
 - `Paths`: A custom paths instance that only reads for images and atlases inside the `<boxname>` directory.
 - `_Paths`: The global paths instance.
 
 ## Portraits
 `dia.portraits` is a map for sprites that are used in dialogue.
 
-You can set portraits by using `dia.portraits["namehere"] = new FlxSprite();` and setting sprite the sprite properties.
+You can set portraits by using `dia.portraits["namehere"] = new FlxSprite();` and setting the sprite properties.
 
 ## Portrait Animations
 There are a few animations you can add to your portrait sprites to make them move during dialogue.
