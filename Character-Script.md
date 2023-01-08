@@ -7,6 +7,5 @@ Character scripts must structured like this `assets/<charactername>/init.hx`, yo
 
 ## Variables
 - `char`: The current character class, used to edit character data.
-- `Paths`: A custom paths instance that only reads for images and atlases inside the `<charactername>` directory.
+- `Paths`: A custom paths instance that only reads for files inside the `<charactername>` directory.
 - `_Paths`: The global paths instance.
-- `vars`: A map for persistent variable storage.
