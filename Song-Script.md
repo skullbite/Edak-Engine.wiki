@@ -1,1 +1,30 @@
 > [Empty Song Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#song-script-yeah-its-kinda-like-psych-engine-shut-up) - [Example Song Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/preload/data/thorns/cutscene.hx)
+
+A song script runs whenever the PlayState is active.
+
+## How to use
+You can make a global script by making a script at `assets/scripts/<yourcoolscriptname>.hx`. 
+You can place a song exclusive script in `assets/data/<songname>/<yourcoolscriptname>.hx`.
+
+## Variables
+- `game`: The active playstate instance.
+- `Paths`: The global paths instance.
+- `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-function.
+
+## Callbacks (All Optional)
+- `onCreate()`: Called after all song scripts are loaded.
+- `onCutscene()`: Called if available in any script and the game is in story mode. If you use this function in your script, you'll have to call `game.startCountdown()`.
+- `onCreatePost()`: Called when PlayState#create is complete.
+- `onCountdownTick(tick:Int)`: Called on each countdown tick. 0=3, 1=2/Ready, 2=3/Go!, 4=song start (it's probably better to use `onSongStart` instead.)
+- `onSongStart()`: Called after the countdown is complete.
+- `onUpdate(elapsed:Float)`: Called every frame.
+- `onUpdatePost()`: Called after PlayState#update is complete.
+- `onPause()`: Called when the player pauses the game.
+- `onCamMove(char:String)`: Called when a mustHitSection camera change is made. Char is either "dad" or "bf".
+- `opponentNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String)`: Called when the opponent hits a note. More info in the empty script at the top.
+- `goodNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String)`: Same as above but for the player.
+- `noteMiss(direction:Int, ?id:Int, ?isSus:Bool, ?shouldHit:Bool, ?noteType:String)`: Called if the player misses a note. Data could be null if player doesn't use ghost tapping.
+- `onComboPop(rating:String, combo:Int, ?msTiming:Float)`: Called when a combo sprite is supposed to popup. If the rating is a miss, `msTiming` will be null.
+- `onEndSong`: Called when the song is about to end. If you use this function, be sure to call `game.endSong()`.
+- `onStepHit(step:Int)`: Called when a step is hit.
+- `onBeatHit(beat:Int)`: Called when a beat is hit.
