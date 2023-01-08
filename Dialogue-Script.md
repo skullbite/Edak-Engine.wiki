@@ -21,10 +21,20 @@ create() {
 - `Paths`: A custom paths instance that only reads for images and atlases inside the `<boxname>` directory.
 - `_Paths`: The global paths instance.
 
-## Portraits
-`dia.portraits` is a map for sprites that are used in dialogue.
+## Callbacks
 
-You can set portraits by using `dia.portraits["namehere"] = new FlxSprite();` and setting the sprite properties.
+### Required
+- `create()`: Where you actually initialize everything.
+
+### Optional
+- `createPost()`: Called after the class is created.
+- `update(elapsed:Float)`: Called every frame.
+- `finish()`: Called when the dialogue complete or the player skips it early. If you use this callback you'll need to call the ending code: `dia.finishCallback();dia.kill();`.
+
+## Portraits
+
+You can set portraits like this: `dia.portraits["namehere"] = new FlxSprite();` 
+And set the sprite properties.
 
 ## Portrait Animations
 There are a few animations you can add to your portrait sprites to make them move during dialogue.
