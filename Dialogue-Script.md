@@ -7,10 +7,8 @@ Dialogue scripts must be structured like this `dialogue/<boxname>/init.hx`. You 
 
 ## Variables
 - `dia`: The current dialogue class, used to edit the dialogue box.
-- `FlxSprite`
 - `Paths`: A custom paths instance that only reads for images and atlases inside the `<boxname>` directory.
 - `_Paths`: The global paths instance.
-- `vars`: A map for persistent variable storage.
 
 ## Portraits
 `dia.portraits` is a map for sprites that are used in dialogue.
