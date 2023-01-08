@@ -1,5 +1,17 @@
 There are a few different types of scripts you can use across edak engine, below are empty templates of the types of scripts you can utilize:
 
+## Custom Substate
+
+```hx
+function create() {
+    // required function that makes the substate, if there's an error, the substate will close itself
+}
+
+function update(elapsed:Float) {
+    // optional: called every frame
+}
+```
+
 ## Character
 
 ```hx
