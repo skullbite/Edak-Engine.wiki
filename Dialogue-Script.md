@@ -7,7 +7,7 @@ Make a dialogue script at `assets/dialogue/<boxname>/init.hx`, you can also plac
 
 You can use your dialogue box in a song script by calling `game.openDialogueBox`.
 
-ex: `game.openDialogueBox("<boxname>", [":bf:swag", ":dad:money"], game.startCountdown);`
+ex: `game.openDialogueBox("<boxname>", [":bf:swag", ":dad:money"], game.startCountdown)`
 
 ## Variables
 - `dia`: The current dialogue class, used to edit the dialogue box.
