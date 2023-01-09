@@ -38,6 +38,6 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `goodNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String)`: Same as above but for the player.
 - `noteMiss(direction:Int, ?id:Int, ?isSus:Bool, ?shouldHit:Bool, ?noteType:String)`: Called if the player misses a note. Data could be null if player doesn't use ghost tapping.
 - `onComboPop(rating:String, combo:Int, ?msTiming:Float)`: Called when a combo sprite is supposed to popup. If the rating is a miss, `msTiming` will be null.
-- `onEndSong`: Called when the song is about to end. If you use this function, be sure to call `game.endSong()`.
+- `onEndSong()`: Called when the song is about to end. If you use this function, be sure to call `game.endSong()`.
 - `onStepHit(step:Int)`: Called when a step is hit.
 - `onBeatHit(beat:Int)`: Called when a beat is hit.
