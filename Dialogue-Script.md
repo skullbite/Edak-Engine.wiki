@@ -22,7 +22,7 @@ create() {
     dia.box = new FlxSprite();
 }
 ```
-- `Paths`: A custom paths instance that only reads for images and atlases inside the `<boxname>` directory.
+- `Paths`: A custom paths instance that only reads for files inside the `<boxname>` directory.
 - `_Paths`: The global paths instance.
 
 ## Callbacks
