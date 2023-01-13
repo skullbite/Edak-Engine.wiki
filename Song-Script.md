@@ -32,7 +32,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `onSongStart()`: Called after the countdown is complete.
 - `onUpdate(elapsed:Float)`: Called every frame.
 - `onUpdatePost()`: Called after PlayState#update is complete.
-- `onGameOver()`: Called when the player runs out of health. If you'd like to open a custom game over substate, do it here.
+- `onGameOver()`: Called when the player runs out of health or calls a reset. If you'd like to open a custom game over substate, do it here.
 - `onGameOverStart()`: Called when the default game over substate opens. It can be accessed and altered via `GameOverSubstate.instance`.
 - `onGameOverUpdate()`: Called every frame on the default game over substate.
 - `onGameOverEnd()`: Called when the end function is called in the default game over substate.
