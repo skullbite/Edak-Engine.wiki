@@ -156,7 +156,7 @@ function opponentNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, note
     // noteType: type of note that got hit
 }
 
-function goodNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String) {
+function goodNoteHit(direction:Int, id:Int, isSus:Bool, shouldHit:Bool, noteType:String) {
     // ^ but for the player
 }
 
