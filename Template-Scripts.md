@@ -121,6 +121,23 @@ function onUpdatePost() {
     // called after PlayState#update is complete
 }
 
+function onGameOver() {
+    // called when the player runs out of health or calls a reset
+}
+
+function onGameOverStart() {
+    // called when the default game over substate opens
+    // use "GameOverSubstate.instance"
+}
+
+function onGameOverUpdate(elapsed:Float) {
+   // called every frame on the default game over substate
+}
+
+function onGameOverEnd() {
+    // called when the end function is called in the default game over substate
+}
+ 
 function onPause() {
     // called when the player pauses the game
 }
