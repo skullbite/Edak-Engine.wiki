@@ -34,7 +34,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `onUpdatePost()`: Called after PlayState#update is complete.
 - `onGameOver()`: Called when the player runs out of health or calls a reset. If you'd like to open a custom game over substate, do it here.
 - `onGameOverStart()`: Called when the default game over substate opens. It can be accessed and altered via `GameOverSubstate.instance`.
-- `onGameOverUpdate()`: Called every frame on the default game over substate.
+- `onGameOverUpdate(elapsed:Float)`: Called every frame on the default game over substate.
 - `onGameOverEnd()`: Called when the end function is called in the default game over substate.
 - `onPause()`: Called when the player pauses the game.
 - `onCamMove(char:String)`: Called when a mustHitSection camera change is made. Char is either "dad" or "bf".
