@@ -5,7 +5,7 @@ A script that runs whenever the PlayState is active.
 ## How to use
 You can make a global script by making a script at `assets/scripts/<yourcoolscriptname>.hx`. 
 
-You can place a song exclusive script in `assets/data/<songname>/<yourcoolscriptname>.hx`.
+You can place a song exclusive script in `assets/song/<songname>/scripts/<yourcoolscriptname>.hx`.
 
 ## Variables
 - `game`: The active playstate instance.
@@ -32,6 +32,10 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `onSongStart()`: Called after the countdown is complete.
 - `onUpdate(elapsed:Float)`: Called every frame.
 - `onUpdatePost()`: Called after PlayState#update is complete.
+- `onGameOver()`: Called when the player runs out of health. If you'd like to open a custom game over substate, do it here.
+- `onGameOverStart()`: Called when the default game over substate opens. It can be accessed and altered via `GameOverSubstate.instance`.
+- `onGameOverUpdate()`: Called every frame on the default game over substate.
+- `onGameOverEnd()`: Called when the end function is called in the default game over substate.
 - `onPause()`: Called when the player pauses the game.
 - `onCamMove(char:String)`: Called when a mustHitSection camera change is made. Char is either "dad" or "bf".
 - `opponentNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String)`: Called when the opponent hits a note. More info in the empty script at the top.
