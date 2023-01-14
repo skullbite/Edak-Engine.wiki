@@ -10,7 +10,7 @@ There are also no plans to make a plug-n-play modding system, any mods made with
 # Building
 > Before you actually read the build instructions linked below, note the following:
 > - You do not need to install the `polymod` or `newgrounds` libraries to build Edak Engine, but you will need to install the `yaml` and `sscript` libraries.
-> - The `sscript` library has to be installed as `haxelib git SScript https://github.com/AltronMaxX/SScript`.
+> - The `sscript` library has to be installed as a git library: `haxelib git SScript https://github.com/AltronMaxX/SScript`.
 > - Although the guide tells you to use Haxe 4.1.5, [install the latest version of Haxe instead](https://haxe.org/download/).
 
 [FNF Build Instructions](https://github.com/FunkinCrew/Funkin#build-instructions) 
