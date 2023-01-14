@@ -2,10 +2,12 @@ Welcome to the Edak Engine wiki!
 
 Here, you can learn how to create mods using edak engine hscript.
 
-# Disclaimer
+# Disclaimers
 Edak Engine doesn't have any sort of built-in editors for assisting in making scripts or anything like that, it's meant to be pure hscript. There are currently no plans to make editors for the engine.
 
 There are also no plans to make a plug-n-play modding system, any mods made with edak engine are meant to be distributed with their executable.
+
+While the intention is to make it easier to soft code mods, this only applies to the PlayState.
 
 # Building
 > Before you actually read the build instructions linked below, note the following:
