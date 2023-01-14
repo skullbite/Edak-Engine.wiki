@@ -20,6 +20,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.moveCamera`: Bool, if false, the camera won't move with each `mustHitSection`.
 - `game.forceCutscene`: Bool, if true, the game will show song cutscenes, even if not in story mode.
 - `game.disableInput`: Bool, if true, the player inputs will be disabled.
+- `game.camZooming`: Bool, if true, the camera will bump.
 - `game.bopSpeed`: Int, bumps the camera every X beats. (default: 4)
 - `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
 - `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
