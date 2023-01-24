@@ -13,7 +13,7 @@ ex: `game.openDialogueBox("<boxname>", [":bf:swag", ":dad:money"], game.startCou
 - `dia`: The current dialogue class, used to edit the dialogue box.
 - `dia.portraits`: A `Map` that holds portraits for all dialogue characters.
 - `dia.speakTxt`: The `FlxTypedText` instance that reads out the dialogue.
-- `dia.groupTxt`: A `FlxTypedGroup` containing the `speakTxt`. Really only added to used for the drop shadow text in week 6.
+- `dia.groupTxt`: A `FlxTypedGroup` containing the `speakTxt`. Really only added to be used for the drop shadow text in week 6.
 - `dia.box`: A null `FlxSprite` that is meant to be defined in the `create()` callback. If it's null after create is complete, the dialogue instance will close itself. If you really don't need a box sprite, you can set it to the bare minimum as shown below:
 ```hx
 import flixel.FlxSprite;
