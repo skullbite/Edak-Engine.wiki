@@ -18,7 +18,7 @@ ex: `game.openDialogueBox("<boxname>", [":bf:swag", ":dad:money"], game.startCou
 ```hx
 import flixel.FlxSprite;
 
-create() {
+function create() {
     dia.box = new FlxSprite();
 }
 ```
