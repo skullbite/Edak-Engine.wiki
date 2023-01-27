@@ -149,11 +149,6 @@ function onCamMove(char:String) {
 
 function opponentNoteHit(direction:Int, note:Note) {
     // called when an opponent hits a note
-    // id: unique number id for the note hit (kinda useless tbh)
-    // direction: 0-3 (0L, 1D, 2U, 3R)
-    // isSus: if the note is a sustain note 
-    // shouldHit: if the note should've been hit (essentially if they enemy hit or missed the note)
-    // noteType: type of note that got hit
 }
 
 function goodNoteHit(direction:Int, note:Note) {
