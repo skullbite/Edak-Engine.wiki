@@ -147,7 +147,7 @@ function onCamMove(char:String) {
     // char is either "bf" or "dad"
 }
 
-function opponentNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, noteType:String) {
+function opponentNoteHit(direction:Int, note:Note) {
     // called when an opponent hits a note
     // id: unique number id for the note hit (kinda useless tbh)
     // direction: 0-3 (0L, 1D, 2U, 3R)
@@ -156,13 +156,13 @@ function opponentNoteHit(id:Int, direction:Int, isSus:Bool, shouldHit:Bool, note
     // noteType: type of note that got hit
 }
 
-function goodNoteHit(direction:Int, id:Int, isSus:Bool, shouldHit:Bool, noteType:String) {
+function goodNoteHit(direction:Int, note:Note) {
     // ^ but for the player
 }
 
-function noteMiss(direction:Int, ?id:Int, ?isSus:Bool, ?shouldHit:Bool, ?noteType:String) {
+function noteMiss(direction:Int, ?note:Note) {
     // ^ but if the player misses a note
-    // all data that isn't the direction could be null if the player doesn't use ghost tapping
+    // note could be null if the player doesn't use ghost tapping
     // be sure to check for that!
 }
 
