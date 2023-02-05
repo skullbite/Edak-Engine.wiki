@@ -1,5 +1,17 @@
 There are a few different types of scripts you can use across edak engine, below are empty templates of the types of scripts you can utilize:
 
+## Custom Notes
+
+```hx
+function loadSprite() {
+    // load your graphics for your note here
+}
+
+function update(elapsed:Float) {
+    // called every frame
+}
+```
+
 ## Custom Substate
 
 ```hx
