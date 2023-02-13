@@ -1,10 +1,15 @@
 There are a few different types of scripts you can use across edak engine, below are empty templates of the types of scripts you can utilize:
 
-## Custom Notes
+## Custom Note
 
 ```hx
+/* all optional */
 function loadSprite() {
     // load your graphics for your note here
+}
+
+function propertyOverride() {
+    // like loadSprite, but used to fix your note if it shows up incorrectly in the PlayState
 }
 
 function update(elapsed:Float) {
