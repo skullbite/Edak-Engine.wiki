@@ -23,5 +23,5 @@ importLib("flixel.group.FlxTypedGroup");
 ```
 If you'd like to import a module under an alias name (like `as`), you can add a second arg to the function to rename it. (i.e `importLib("flixel.FlxBasic", "BasicButAwesome");`) If a module is already imported to your script and you try to import it again, it won't import anything. Same with importing non-existent modules.
 
-## FlxColor
+## FlxColor/Abstract Type
 FlxColor is an abstract type which isn't supported by hscript. Currently there is no workaround for this. You can still use hex ints as color values.
