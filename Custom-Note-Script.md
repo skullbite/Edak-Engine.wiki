@@ -1,1 +1,1 @@
-WIP
+> [Empty Custom Note Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#custom-note) - [Example Custom Note Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/custom-notes/rainbow-note-idk.hx)
