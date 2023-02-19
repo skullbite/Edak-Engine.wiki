@@ -1,10 +1,10 @@
-> [Empty Substate Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#custom-substate) - [Example Song Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/substates/test/init.hx)
+> [Empty Substate Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#custom-substate) - [Example Song Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/substates/test/init.hxs)
 
 Custom substate scripts create a custom substate.
 
 ## How to use
 
-Make custom substate script at `assets/substates/<mysub>/init.hx`, you can put your substates assets in the `<mysub>` folder too.
+Make custom substate script at `assets/substates/<mysub>/init.hxs`, you can put your substates assets in the `<mysub>` folder too.
 
 You can call your substate in a song script by using `game.openCustomSubState`.
 
