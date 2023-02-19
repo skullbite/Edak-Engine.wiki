@@ -3,7 +3,7 @@
 Character scripts are of course used to generate character sprites.
 
 ## How to use
-Make a stage script at `assets/<charactername>/init.hx`, you can also place your character assets in  the `<charactername>` folder.
+Make a stage script at `assets/<charactername>/init.hxs`, you can also place your character assets in  the `<charactername>` folder.
 
 ## Variables
 - `char`: The current character class (extended `FlxSprite`), used to edit character data.
