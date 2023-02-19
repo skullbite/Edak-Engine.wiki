@@ -3,7 +3,7 @@
 Stage scripts are used to create stages. 
 
 ## How to use
-Make a stage script at `assets/stages/<stagenamehere>/init.hx`, you can also put your stage assets in this directory.
+Make a stage script at `assets/stages/<stagenamehere>/init.hxs`, you can also put your stage assets in this directory.
 
 Make your sprites and add them via `stage.add`.
 
