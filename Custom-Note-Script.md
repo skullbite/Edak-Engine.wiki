@@ -11,7 +11,7 @@ If you've set it up properly your custom note should appear in the charting stat
 - `note`: the current note class, just a slightly extended FlxSprite, used to edit the note.
 
 ## Callbacks (All Optional)
-In theory if you want a custom note without 
+In theory if you want a custom note without any graphical changes, you could just make an empty file.
 - `loadSprite()`: Essentially a create callback. Load the graphics for your note here.
 - `propertyOverride()`: Helper callback, if your note shows up incorrectly in the PlayState, you can fix it here.
 - `update(elpased:Float)`: Called every frame.
