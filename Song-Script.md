@@ -3,9 +3,9 @@
 A script that runs whenever the PlayState is active.
 
 ## How to use
-You can make a global script by making a script at `scripts/<yourcoolscriptname>.hx`. 
+You can make a global script by making a script at `scripts/<yourcoolscriptname>.hxs`. 
 
-You can place a song exclusive script in `songs/<songname>/scripts/<yourcoolscriptname>.hx`.
+You can place a song exclusive script in `songs/<songname>/scripts/<yourcoolscriptname>.hxs`.
 
 ## Variables
 - `game`: The active playstate instance.
