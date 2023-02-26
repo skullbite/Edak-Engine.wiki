@@ -12,10 +12,12 @@ Make your sprites and add them via `stage.add`.
 - `stage.publicSprites`: A `Map` for public sprite variables. Add sprites here if you want to mess with them outside of the stage script.
 - `stage.foreground`: A `FlxTypedGroup` that gets added after the rest of the sprites.
 - `stage.infrontOfGf`: A `FlxTypedGroup` that gets added in front of girlfriend. (i hate limo so much)
-- `stage.defaultCamZoom`: A float value for how zoomed in the camera is on your stage.
 - `stage.cameraDisplace`: An XY pair accessible via `stage.cameraDisplace.x` and `stage.cameraDisplace.y` that changes where the camera starts at on your stage.
 - `Paths`: A custom paths instance that only reads for files inside the `<stagenamehere>` directory.
 - `_Paths`: The global paths instance.
+#### PlayState variables
+- `PlayState.defaultCamZoom`: A float value for how zoomed in the camera is on your stage. (default: 1.05)
+- `PlayState.curUi`: A string value for which ui type (strums, notes and combo) should be used. (Game comes with support for "normal" and "pixel")
 
 ## Callbacks
 
