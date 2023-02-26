@@ -24,6 +24,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.bopSpeed`: Int, bumps the camera every X beats. (default: 4)
 - `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
 - `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
+- `game.splashOffsets`: XY pair, changes the offsets on note splashes.
 
 ## Callbacks (All Optional)
 - `onCreate()`: Called after all song scripts are loaded.
@@ -39,6 +40,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `onGameOverEnd()`: Called when the end function is called in the default game over substate.
 - `onPause()`: Called when the player pauses the game.
 - `onCamMove(char:String)`: Called when a mustHitSection camera change is made. Char is either "dad" or "bf".
+- `onNoteSpawn(note:Note)`: Called when a new note is created (all notes are created while create. Use to check `note.isSustainNote` to see if the note is a hold, and `note.mustPress` to see if it's the player's note or not.
 - `opponentNoteHit(direction:Int, note:Note)`: Called when the opponent hits a note.
 - `goodNoteHit(direction:Int, note:Note)`: Same as above but for the player.
 - `noteMiss(direction:Int, ?note:Note)`: Called if the player misses a note. Note could be null if player doesn't use ghost tapping.
