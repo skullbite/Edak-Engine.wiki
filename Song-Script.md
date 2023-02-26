@@ -40,7 +40,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `onGameOverEnd()`: Called when the end function is called in the default game over substate.
 - `onPause()`: Called when the player pauses the game.
 - `onCamMove(char:String)`: Called when a mustHitSection camera change is made. Char is either "dad" or "bf".
-- `onNoteSpawn(note:Note)`: Called when a new note is created (all notes are created while create. Use to check `note.isSustainNote` to see if the note is a hold, and `note.mustPress` to see if it's the player's note or not.
+- `onNoteSpawn(note:Note)`: Called when a new note is created. Use to check `note.isSustainNote` to see if the note is a hold, and `note.mustPress` to see if it's the player's note or not.
 - `opponentNoteHit(direction:Int, note:Note)`: Called when the opponent hits a note.
 - `goodNoteHit(direction:Int, note:Note)`: Same as above but for the player.
 - `noteMiss(direction:Int, ?note:Note)`: Called if the player misses a note. Note could be null if player doesn't use ghost tapping.
