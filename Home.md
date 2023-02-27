@@ -1,5 +1,3 @@
-> **Action builds are busted as of right now.**
-
 Welcome to the Edak Engine wiki!
 
 Here, you can learn how to create mods using edak engine.
@@ -12,7 +10,7 @@ Here, you can learn how to create mods using edak engine.
 - While the intention is to make it easier to soft code mods, this only applies to the PlayState.
 
 # Available Builds
-Edak Engine is currently pending "stable" builds until the project leaves beta; For the time being, bleeding edge [action builds](https://github.com/Skullbite/Edak-Engine/actions/) of the engine are available.
+Action builds are currently busted. ~~Edak Engine is currently pending "stable" builds until the project leaves beta; For the time being, bleeding edge [action builds](https://github.com/Skullbite/Edak-Engine/actions/) of the engine are available.~~
 
 # Building
 > Before you actually read the build instructions linked below, note the following:
