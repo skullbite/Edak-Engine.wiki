@@ -14,9 +14,13 @@ Action builds are currently busted. ~~Edak Engine is currently pending "stable" 
 
 # Building
 > Before you actually read the build instructions linked below, note the following:
-> - You do not need to install the `polymod` or `newgrounds` libraries to build Edak Engine, but you will need to install the `yaml`, `hxcodec` and `sscript` libraries.
-> - The `sscript` library has to be installed via git: `haxelib git SScript https://github.com/TheWorldMachinima/SScript`.
 > - Although the guide tells you to use Haxe 4.1.5, [install the latest version of Haxe instead](https://haxe.org/download/).
+> - You do not need to install the `polymod` or `newgrounds` libraries to build Edak Engine, but you will need to install the `yaml`, `hxcodec` and `sscript` libraries. All the install commands are listed below:
+> ```
+> haxelib install yaml
+> haxelib install hxcodec
+> haxelib git SScript https://github.com/TheWorldMachinima/SScript 0b7303fd3f240a581afba7e94ee34f8c4693990e
+> ```
 
 [FNF Build Instructions](https://github.com/FunkinCrew/Funkin#build-instructions) 
 
