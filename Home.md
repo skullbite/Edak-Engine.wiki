@@ -3,6 +3,7 @@ Welcome to the Edak Engine wiki!
 Here, you can learn how to create mods using edak engine.
 
 # Disclaimers
+- Edak Enigne is currently in **ALPHA**. Expect the unexpected (behaviors.)
 - Edak Engine doesn't have any sort of built-in editors for assisting in making scripts or anything like that. There are currently no plans to make editors for the engine.
 
 - ~~There are also no plans to make a plug-n-play modding system, any mods made with edak engine are meant to be distributed with their executable.~~ i mean maybe 😳 
