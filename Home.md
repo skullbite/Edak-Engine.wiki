@@ -25,6 +25,5 @@ Edak Engine is currently pending "stable" builds until the project leaves alpha;
 
 [FNF Build Instructions](https://github.com/FunkinCrew/Funkin#build-instructions) 
 
-
 # Do me a favor
 If you use edak engine and encounter any bugs, please tell me in the issues or the [discord](https://discord.gg/AnmsVxDy79).
