@@ -11,7 +11,7 @@ Here, you can learn how to create mods using edak engine.
 - While the intention is to make it easier to soft code mods, this only applies to the PlayState.
 
 # Available Builds
-Edak Engine is currently pending "stable" builds until the project leaves alpha; For the time being, [nightly](https://github.com/Skullbite/Edak-Engine/releases/tag/nightly) of the engine are available.
+Edak Engine is currently pending "stable" builds until the project leaves alpha; For the time being, [nightly](https://github.com/Skullbite/Edak-Engine/releases/tag/nightly) builds of the engine are available.
 
 # Building
 > Before you actually read the build instructions linked below, note the following:
