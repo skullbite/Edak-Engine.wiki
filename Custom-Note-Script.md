@@ -3,7 +3,7 @@
 Custom note scripts make custom notes. (guh)
 
 ## How to Use
-Make a custom note script at `assets/custom-notes/<yourcoolnote>.hxs`, it's recommended you put your note assets somewhere in `assets/images/strums`.
+Make a custom note script at `custom-notes/<yourcoolnote>.hxs`, it's recommended you put your note assets somewhere in `images/strums`.
 
 If you've set it up properly your custom note should appear in the charting state, under the note tab.
 
@@ -14,4 +14,4 @@ If you've set it up properly your custom note should appear in the charting stat
 In theory if you want a custom note without any graphical changes, you could just make an empty file.
 - `loadSprite()`: Essentially a create callback. Load the graphics for your note here.
 - `propertyOverride()`: Helper callback, if your note shows up incorrectly in the PlayState, you can fix it here.
-- `update(elpased:Float)`: Called every frame.
+- `update(elapsed:Float)`: Called every frame.
