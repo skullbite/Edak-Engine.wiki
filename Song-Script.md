@@ -24,7 +24,6 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.bopSpeed`: Int, bumps the camera every X beats. (default: 4)
 - `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
 - `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
-- `game.splashOffsets`: XY pair, changes the offsets on note splashes.
 
 ## Callbacks (All Optional)
 - `onCreate()`: Called after all song scripts are loaded.
