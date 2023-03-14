@@ -4,7 +4,7 @@ Custom substate scripts create a custom substate.
 
 ## How to use
 
-Make custom substate script at `assets/substates/<mysub>/init.hxs`, you can put your substates assets in the `<mysub>` folder too.
+Make custom substate script at `substates/<mysub>/init.hxs`, you can put your substates assets in the `<mysub>` folder too.
 
 You can call your substate in a song script by using `game.openCustomSubState`.
 
@@ -18,6 +18,6 @@ ex: `game.openCustomSubState("<mysub>")`
 ## Callbacks
 
 ### Required
-- `create()`: The function where you initalize your substate, if an error occurs, your substate will close itself.
+- `create()`: The function where you initialize your substate, if an error occurs, your substate will close itself.
 ### Optional
 - `update(elapsed:Float)`: Updates every frame.
