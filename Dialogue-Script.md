@@ -3,7 +3,7 @@
 Dialogue scripts are used to make dialogue boxes.
 
 ## How to use
-Make a dialogue script at `assets/dialogue/<boxname>/init.hx`, you can also place your box assets in the `<boxname>` folder.
+Make a dialogue script at `dialogue/<boxname>/init.hx`, you can also place your box assets in the `<boxname>` folder.
 
 You can use your dialogue box in a song script by calling `game.openDialogueBox`.
 
