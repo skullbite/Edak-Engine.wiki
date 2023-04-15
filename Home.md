@@ -22,7 +22,7 @@ Edak Engine is currently pending "stable" builds until the project leaves alpha;
 > ```
 > haxelib install yaml
 > haxelib install hxcodec
-> haxelib git SScript https://github.com/TheWorldMachinima/SScript 0b7303fd3f240a581afba7e94ee34f8c4693990e
+> haxelib git SScript https://github.com/TheWorldMachinima/SScript
 > ```
 
 [FNF Build Instructions](https://github.com/FunkinCrew/Funkin#build-instructions) 
