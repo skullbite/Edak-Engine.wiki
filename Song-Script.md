@@ -8,6 +8,10 @@ You can place a song exclusive script in `songs/<songname>/scripts/<yourcoolscri
 ## Variables
 - `game`: The active playstate instance.
 - `Paths`: The global paths instance.
+- `add(object:FlxBasic)`: Shorthand for `PlayState.instance.add`.
+- `addToHUD(object:FlxBasic)`: Shorthand for `object.cameras=[PlayState.instance.camHUD];PlayState.instance.add(object);`.
+- `addToTop(object:FlxBasic)`: Shorthand for `object.cameras=[PlayState.instance.camTop];PlayState.instance.add(object);`.
+- `remove(object:FlxBasic)`: Shorthand for `PlayState.instance.remove`.
 - `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-callback.
 
 ## Useful game variables
