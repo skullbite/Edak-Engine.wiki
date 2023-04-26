@@ -7,8 +7,6 @@ Here, you can learn how to create mods using edak engine.
 - Edak Engine is currently in **ALPHA**. Expect breaking changes, bugs and unexpected behaviors.
 - Edak Engine doesn't have any sort of built-in editors for assisting in making scripts or anything like that. There are currently no plans to make editors for the engine.
 
-- ~~There are also no plans to make a plug-n-play modding system, any mods made with edak engine are meant to be distributed with their executable.~~ i mean maybe 😳 
-
 - While the intention is to make it easier to soft code mods, this only applies to the PlayState.
 
 ## Available Builds
