@@ -1,4 +1,16 @@
-> [Empty Substate Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#custom-substate) - [Example Song Script](https://github.com/Skullbite/Edak-Engine/blob/edak/assets/substates/test/init.hxs)
+<details closed>
+<summary>Empty Script</summary>
+<br>
+
+> An example substate script can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/substates).
+```hx
+function create() {}
+function update(elapsed:Float) {}
+function sectionHit(section:Int) {}
+function beatHit(beat:Int) {}
+function stepHit(step:Int) {}
+```
+</details>
 
 Custom substate scripts create a custom substate.
 
@@ -20,4 +32,7 @@ ex: `game.openCustomSubState("<mysub>")`
 ### Required
 - `create()`: The function where you initialize your substate, if an error occurs, your substate will close itself.
 ### Optional
+- `sectionHit(section:Int)`: Called every section.
+- `beatHit(beat:Int)`: Called every beat.
+- `stepHit(step:Int)`: Called every step.
 - `update(elapsed:Float)`: Updates every frame.
