@@ -40,4 +40,4 @@ After everything is setup, run `lime build <windows/mac>` or `lime build <window
 ## Notes
 - The first time you build the game, it could take 20 minutes or longer. This is because it has to build each and every module for the game to use, any builds made after the first one will generally build much faster, as they only rebuild edited files.
 
-- If you intend on maintaining a source code of EE on github or anywhere else, be sure to [change the remote origin url](https://stackoverflow.com/questions/2432764/how-do-i-change-the-uri-url-for-a-remote-git-repository) before making commits
+- If you intend on maintaining a source code of EE on github or anywhere else, be sure to [change the remote origin url](https://stackoverflow.com/questions/2432764/how-do-i-change-the-uri-url-for-a-remote-git-repository) before making commits.
