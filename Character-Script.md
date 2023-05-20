@@ -25,6 +25,7 @@ Make a character script at `characters/<charactername>/init.hxs`, you can also p
   - `char.deadData.sound`: The string path to the death sound to use on the game over screen.
   - `char.deadData.music`: The string path to the death song used on the game over screen.
   - `char.deadData.end`: The string path to the concluding sound for the game over screen.
+  - `char.deadData.bpm`: BPM for the death song used on the game over screen.
 - `char.bopSpeed`: How many beats it takes for the character to dance. If the character is detected having `danceLeft` and `danceRight` animations, this will be set to 1.
 - `char.stopAnims`: If true, the character will not respond to any new animation calls.
 - `char.stopSinging`: If true, the character will not respond to any singing animation calls.
