@@ -12,8 +12,6 @@ function stepHit(step:Int) {}
 ```
 </details>
 
-Custom substate scripts create a custom substate.
-
 ## How to use
 
 Make custom substate script at `substates/<mysub>/init.hxs`, you can put your substates assets in the `<mysub>` folder too.
