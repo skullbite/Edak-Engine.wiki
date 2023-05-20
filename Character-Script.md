@@ -29,7 +29,7 @@ Make a character script at `characters/<charactername>/init.hxs`, you can also p
 - `char.stopAnims`: If true, the character will not respond to any new animation calls.
 - `char.stopSinging`: If true, the character will not respond to any singing animation calls.
 - `char.stopDancing`: If true, the character will not respond to any dancing calls (if animation includes "dance" or is "idle").
-- `char.displaceData`: A data set with `x`, `y`, `camX`, `camY`. `x` and `y` changes will displace the character, `camX` and `camY` will displace where the camera is when focused on the character.
+- `char.displaceData`: A data set with `x`, `y`, `camX`, `camY`. `x` and `y` changes will displace the character sprite, `camX` and `camY` will displace where the camera is when focused on the character.
 - `Paths`: A custom paths instance that only reads for files inside the `characters/<charactername>` directory.
 - `_Paths`: The global paths instance.
 
