@@ -2,7 +2,7 @@
 <summary>Empty Script</summary>
 <br>
 
-> Example note scripts can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/custom-notes).
+> An example note script can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/custom-notes).
 ```hx
 function create(curUi:String) {}
 function update(elapsed:Float) {}
