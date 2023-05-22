@@ -12,7 +12,7 @@
   - [Haxe Extension Pack](https://marketplace.visualstudio.com/items?itemName=vshaxe.haxe-extension-pack)
 
 ## 3. Clone EE
-First thing to do is get a copy the Edak Engine source code. You can do this by running the following commands:
+First thing to do is get a copy of the Edak Engine source code. You can do this by running the following commands:
 ```
 git clone https://github.com/Skullbite/Edak-Engine.git
 cd Edak-Engine
