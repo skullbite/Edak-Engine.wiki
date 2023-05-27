@@ -20,8 +20,8 @@ Make a character script at `characters/<charactername>/init.hxs`, you can also p
 ## Variables
 - `char`: The current character class (extended `FlxSprite`), used to edit character data.
 - `char.iconName`: The name of the icon you want to use for the character. If unset it uses `char.curCharacter`.
-- `char.deadData`: A data set for the game over screen, if unset it uses `char.curCharacter`.
-  - `char.deadData.char`: The name of the character to use on the game over screen.
+- `char.deadData`: A data set for the game over screen.
+  - `char.deadData.char`: The name of the character to use on the game over screen, if unset it uses `char.curCharacter`.
   - `char.deadData.sound`: The string path to the death sound to use on the game over screen.
   - `char.deadData.music`: The string path to the death song used on the game over screen.
   - `char.deadData.end`: The string path to the concluding sound for the game over screen.
