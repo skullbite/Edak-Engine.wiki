@@ -2,7 +2,7 @@
 <summary>Empty Script</summary>
 <br>
 
-> An example substate script can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/substates).
+> Example dialogue scripts can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/dialogue).
 ```hx
 function create() {}
 function update(elapsed:Float) {}
