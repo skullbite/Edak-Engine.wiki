@@ -1,4 +1,20 @@
-> [Empty Dialogue Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#dialogue) - [Example Dialogue Script](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/dialogue/senpai)
+<details closed>
+<summary>Empty Script</summary>
+<br>
+
+> An example substate script can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/substates).
+```hx
+function create() {}
+function update(elapsed:Float) {}
+function preLine(portrait:String, ?textLine:String) {}
+function finish() {
+    // code here
+    dia.finishCallback();
+    dia.kill();
+}
+```
+</details>
+
 
 Dialogue scripts are used to make dialogue boxes.
 
