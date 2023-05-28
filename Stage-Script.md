@@ -12,8 +12,6 @@ function stepHit(step:Int) {}
 ```
 </details>
 
-Stage scripts are used to create stages. 
-
 ## How to use
 Make a stage script at `stages/<stagenamehere>/init.hxs`. You can put your assets in the same folder.
 
