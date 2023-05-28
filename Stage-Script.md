@@ -29,7 +29,7 @@ Make your sprites and add them via the `add` function.
 - `create()`: This is where you actually create all your stage variables.
 
 ### Optional
-- `createPost()`: A function called after bf (`PlayState.bf`), gf (`PlayState.gf`) and dad (`PlayState.dad`) are created, use this function to reposition your characters.
+- `createPost()`: A function called after the stage, bf (`PlayState.bf`), gf (`PlayState.gf`) and dad (`PlayState.dad`) are created, recommended use of this callback would be repositioning characters.
 - `stepHit(step:Int)`: Called every time a step is hit from the PlayState. Good for making background characters bop.
 - `beatHit(beat:Int)`: Called every time a beat is hit from the PlayState.
 - `sectionHit(section:Int)`: Called every time a section is hit from the PlayState.
