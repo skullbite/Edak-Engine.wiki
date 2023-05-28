@@ -1,4 +1,16 @@
-> [Empty Stage Script](https://github.com/Skullbite/Edak-Engine/wiki/Template-Scripts#stage) - [Example Stage Script](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/stages/stage)
+<details closed>
+<summary>Empty Script</summary>
+<br>
+
+> Example stage scripts can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/assets/stages).
+```hx
+function create() {}
+function update(elapsed:Float) {}
+function sectionHit(section:Int) {}
+function beatHit(beat:Int) {}
+function stepHit(step:Int) {}
+```
+</details>
 
 Stage scripts are used to create stages. 
 
