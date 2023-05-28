@@ -3,7 +3,9 @@
 Stage scripts are used to create stages. 
 
 ## How to use
-Make a stage script at `assets/stages/<stagenamehere>/init.hxs`, you can also put your stage assets in this directory.
+Make a stage script at `stages/<stagenamehere>/init.hxs`. You can put your assets in the same folder.
+
+Unlike other script types, `Paths` searches for local paths like the assets folder instead of at the top layer. This means `Paths.image("bg")` will look for `stages/<stagenamehere>/images/bg.png`. If you'd prefer the standard method of searching, make the first line in your create callback `Paths.useFullDir = false;`.
 
 Make your sprites and add them via the `add` function.
 
@@ -30,4 +32,5 @@ Make your sprites and add them via the `add` function.
 - `createPost()`: A function called after bf (`PlayState.bf`), gf (`PlayState.gf`) and dad (`PlayState.dad`) are created, use this function to reposition your characters.
 - `stepHit(step:Int)`: Called every time a step is hit from the PlayState. Good for making background characters bop.
 - `beatHit(beat:Int)`: Called every time a beat is hit from the PlayState.
+- `sectionHit(section:Int)`: Called every time a section is hit from the PlayState.
 - `update(elapsed:Float)`: Called every frame.
