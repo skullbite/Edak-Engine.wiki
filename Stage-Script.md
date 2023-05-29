@@ -30,7 +30,7 @@ Make your sprites and add them via the `add` function.
 #### PlayState variables
 - `PlayState.defaultCamZoom`: A float value for how zoomed in the camera is on your stage. (default: 1.05)
 - `PlayState.curUi`: A string value for which ui type (strums, notes and combo) should be used. (Game comes with support for "normal" and "pixel")
-- `PlayState.startOn`: A dynamic value that allows you to set where the camera begins at on your stage, this can be set to `bf`, `gf`, `dad` or a 2 float value array.
+- `PlayState.startOn`: A dynamic value that allows you to set where the camera begins at on your stage, this can be either "bf", "gf", "dad" or an array with 2 floats.
 - `PlayState.moveCam(val:Dynamic)`: Same as above, but it's a function you can call mid-game.
 
 ## Callbacks
