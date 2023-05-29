@@ -20,11 +20,16 @@ Global events can be made at `events/<coolname>.hxs`.
 Song exclusive events can be made at `songs/<songnamehere>/events/<coolname>.hxs`.
 
 Events are loaded in the following order:
-1. Song Events
-2. Mod Events (if applicable)
-3. Asset Events
+1. Song Events (song/*/events)
+2. Mod Events (mods/*/events) (if applicable)
+3. Asset Events (assets/events)
 
 If you have two events with the same `init` name, the first one to load will be used.
+
+If your event loads properly, you'll see it under the events tab in the charting state.
+
+<img width="310" alt="image" src="https://github.com/Skullbite/Edak-Engine/assets/20869262/5743c3cc-0f04-4a95-892d-1ec2a587b127">
+
 
 ## Variables
 
