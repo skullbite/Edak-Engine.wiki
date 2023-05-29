@@ -17,7 +17,7 @@ function callback(value1:String, value2:String) {}
 ## How to Use
 Global events can be made at `events/<coolname>.hxs`.
 
-Song exclusive can be made at `songs/<songnamehere>/events/<coolname>.hxs`.
+Song exclusive events can be made at `songs/<songnamehere>/events/<coolname>.hxs`.
 
 Events are loaded in the following order:
 1. Song Events
