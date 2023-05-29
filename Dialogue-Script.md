@@ -15,9 +15,6 @@ function finish() {
 ```
 </details>
 
-
-Dialogue scripts are used to make dialogue boxes.
-
 ## How to use
 Make a dialogue script at `dialogue/<boxname>/init.hxs`, you can also place your box assets in the `<boxname>` folder.
 
