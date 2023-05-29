@@ -33,14 +33,16 @@ function stepHit(step:Int) {}
 function beatHit(beat:Int) {}
 function sectionHit(section:Int) {}
 function eventLoad(eventName:String, value1:String, value2:String) {}
-function event(eventName:String, value1:String, value2:String)
+function event(eventName:String, value1:String, value2:String) {}
 ```
 </details>
 
-## Info
-You can place a global script at `scripts/<yourcoolscriptname>.hxs`. 
+## How to Use
+You can make a global script at `scripts/<yourcoolscriptname>.hxs`. 
 
-You can place a song exclusive script in `songs/<songname>/scripts/<yourcoolscriptname>.hxs`.
+You can make a song exclusive script in `songs/<songname>/scripts/<yourcoolscriptname>.hxs`.
+
+These scripts execute when the playstate
 
 ## Variables
 - `game`: The active playstate instance.
@@ -49,7 +51,7 @@ You can place a song exclusive script in `songs/<songname>/scripts/<yourcoolscri
 - `addToHUD(object:FlxBasic)`: Utility that adds a sprite to the HUD camera.
 - `addToTop(object:FlxBasic)`: Utility that adds a sprite to the top camera.
 - `remove(object:FlxBasic)`: Shorthand for `PlayState.instance.remove`.
-- `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-callback.
+- `STOP`: A value that can be returned in most callback functions to stop the function from completing. This could be used to create your own functionality and visuals per-callback. (does not work on every callback, list pending)
 
 ## Useful game variables
 There are a few variables in the PlayState that can be useful in your song script depending on what you're looking to achieve.
@@ -68,7 +70,8 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.moveCam(target:Dynamic)`: Shortcut for moving the game camera, target can either be "bf", "gf", "dad" or an array with 2 floats.
 - `game.preloadEvent(eventName:String, value1:String, value2:String)`: Preloads an uncharted event.
 - `game.invokeEvent(eventName:String, value1:String, value2:String)`: Invokes an uncharted event.
-- `game.openDialogueBox(boxType:String, dialogue:Array<String>, callback:Void -> Void)`: Opens a cy
+- `game.openDialogueBox(boxType:String, dialogue:Array<String>, callback:Void -> Void)`: Opens a [custom dialogue box](https://github.com/Skullbite/Edak-Engine/wiki/Stage-Script).
+
 
 ## Callbacks (All Optional)
 - `create()`: Called after all song scripts are loaded.
