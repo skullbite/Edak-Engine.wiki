@@ -32,6 +32,8 @@ function songEnd() {
 function stepHit(step:Int) {}
 function beatHit(beat:Int) {}
 function sectionHit(section:Int) {}
+function eventLoad(eventName:String, value1:String, value2:String) {}
+function event(eventName:String, value1:String, value2:String)
 ```
 </details>
 
@@ -62,6 +64,12 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
 - `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
 
+## Useful game functions
+- `game.moveCam(target:Dynamic)`: Shortcut for moving the game camera, target can either be "bf", "gf", "dad" or an array with 2 floats.
+- `game.preloadEvent(eventName:String, value1:String, value2:String)`: Preloads an uncharted event.
+- `game.invokeEvent(eventName:String, value1:String, value2:String)`: Invokes an uncharted event.
+- `game.openDialogueBox(boxType:String, dialogue:Array<String>, callback:Void -> Void)`: Opens a cy
+
 ## Callbacks (All Optional)
 - `create()`: Called after all song scripts are loaded.
 - `cutscene()`: Called if available in any script and the game is in story mode. If you use this function in your script, you'll have to call `game.startCountdown()`.
@@ -85,3 +93,7 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `sectionHit(section:Int)`: Called when a section is hit.
 - `stepHit(step:Int)`: Called when a step is hit.
 - `beatHit(beat:Int)`: Called when a beat is hit.
+- `eventLoad(eventName:String, value1:String, value2:String)`: Called when an event gets preloaded.
+- `event(eventName:String, value1:String, value2:String)`: Called when an event is invoked.
+
+*Note: These do not all necessarily execute in the order shown.*
