@@ -12,7 +12,10 @@ function update(elapsed:Float) {}
 ## How to Use
 Make a custom note script at `custom-notes/<yourcoolnote>.hxs`, it's recommended you put your note assets somewhere in `images/strums` but anywhere in the `images` folder works.
 
-If you've set it up properly your custom note should appear in the charting state, under the note tab.
+If you've set it up properly your custom note should appear in the charting state, under the Note Data tab.
+
+<img width="331" alt="image" src="https://github.com/Skullbite/Edak-Engine/assets/20869262/3f8f06f8-d06f-44d4-a2f1-33473ddabe98">
+
 
 ## Variables
 - `note`: the current note class (extended `FlxSprite`), used to edit the note.
