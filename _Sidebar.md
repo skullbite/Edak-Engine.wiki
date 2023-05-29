@@ -1,13 +1,9 @@
-<h3 style="text-align:center">General</h3>
-
----
+## General
 - **[Home](https://github.com/Skullbite/Edak-Engine/wiki)**
 - **[Building](https://github.com/Skullbite/Edak-Engine/wiki/Building)**
 - **[Caveats](https://github.com/Skullbite/Edak-Engine/wiki/Caveats)**
 
-<h3 style="text-align:center">Scripts</h3>
-
----
+## Scripts
 - **[General Info](https://github.com/Skullbite/Edak-Engine/wiki/General-Script-Data)**
 - **[Custom Notes](https://github.com/Skullbite/Edak-Engine/wiki/Custom-Note-Script)**
 - **[Characters](https://github.com/Skullbite/Edak-Engine/wiki/Character-Script)**
