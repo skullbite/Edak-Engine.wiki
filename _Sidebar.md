@@ -1,7 +1,9 @@
 ## General
 - **[Home](https://github.com/Skullbite/Edak-Engine/wiki)**
 - **[Building](https://github.com/Skullbite/Edak-Engine/wiki/Building)**
+- **[Making Mods](https://github.com/Skullbite/Edak-Engine/wiki/Making-A-Mod)**
 - **[Caveats](https://github.com/Skullbite/Edak-Engine/wiki/Caveats)**
+- **[Shortcuts](https://github.com/Skullbite/Edak-Engine/wiki/Shortcuts)**
 
 ## Scripts
 - **[General Info](https://github.com/Skullbite/Edak-Engine/wiki/General-Script-Data)**
