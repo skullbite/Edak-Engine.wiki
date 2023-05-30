@@ -1,3 +1,4 @@
+> ### Notes
 > - As of right now Edak Engine doesn't have a priority mod system. (Mods cannot override any part of non-PlayState related menus)
 > - A template of the mod folder structure can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/example_mod) and downloaded with [this](https://download-directory.github.io).
  
@@ -27,7 +28,8 @@ week8
 
 ### B. Story Characters
 If you want characters to appear for your week in the story menu, you'll have to make story characters.
-Inside your mod folder make a `.yaml` file with any name and add it to `data/weeks/characters`.
+
+Inside your mod folder at `data/weeks/characters`, make a `.yaml` file with any name.
 
 <details closed>
 <summary>Story Character YAML Example</summary>
@@ -49,9 +51,15 @@ framerate: 24
 ### C. Difficulties
 Inside your mod folder at `data/difficulties`, make a `.yaml` file with any name.
 <details closed>
-
+<summary>Difficulty YAML Example</summary>
+```yml
+color: 0xFF00FF00 # The text color of your difficulty.
+loadsDifferentSong: false # Whether or not this difficulty loads a different version of the target song. If true the game will look for Inst-<difficulty>.ogg and Voice-<difficulty>.ogg when loading the song.
+offsets: # The image offsets for your story mode difficulty image. (Image path: images/difficulties/<difficulty>)
+  - 20
+  - 0
+```
 </details>
-
 
 ### D. Weeks Themselves
 Inside your mod folder at `data/weeks`, make a `.yaml` file with any name.
@@ -67,7 +75,7 @@ songs: # The songs for your week, match the names to the ones in your "songs" fo
   - Bopeebo
   - Fresh
   - DadBattle
-colors: # The colors for the freeplay background. If you're using the same color for all songs you only have to provide one, otherwise, provide the one for each song.
+colors: # The colors for the freeplay background. If you're using the same color for all songs you only have to provide one, otherwise, provide the one for each song. Format in 0xAARRGGBB.
   - 0xfff191ba
 icons: # The icons for the freeplay state. Same premise as colors.
   - dad
