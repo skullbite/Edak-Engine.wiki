@@ -17,6 +17,8 @@ function dance() {}
 ## How to use
 Make a character script at `characters/<charactername>/init.hxs`, you can also place your character assets in the `<charactername>` folder.
 
+If the `create` callback doesn't finish successfully, a bf will spawn in your character's place.
+
 ## Variables
 - `char`: The current character class (extended `FlxSprite`), used to edit character data.
 - `char.iconName`: The name of the icon you want to use for the character. If unset it uses `char.curCharacter`.
