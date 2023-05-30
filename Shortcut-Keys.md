@@ -7,7 +7,7 @@ i don't think shortcuts is the right word but yayyy
 - `0`: Toggle Game Mute
 
 ## PlayState
-- `1`: Hide HUD camera (botplay only)
+- `1`: Toggle HUD camera visibility (botplay only)
 - `7`: Open Charting State
 - `8`: Open Animation Debugger for dad
 - `CTRL+8`: Open Animation Debugger for bf
