@@ -14,7 +14,6 @@ There are multiple components that go into making a week.
 
 Before actually making any week files, you need to make an `order.txt` file in `data/weeks`. This file will contain your week names in the order you want them to appear on the story menu. (or the order you want the songs to be listed in the freeplay menu)
 
-
 <details closed>
 <summary>Example</summary>
 
@@ -25,6 +24,7 @@ money
 week8
 ```
 </details>
+
 
 ### B. Story Characters
 If you want characters to appear for your week in the story menu, you'll have to make story characters.
@@ -48,6 +48,8 @@ framerate: 24
 ```
 </details>
 
+---
+
 ### C. Difficulties
 Inside your mod folder at `data/difficulties`, make a `.yaml` file with any name.
 <details closed>
@@ -60,6 +62,8 @@ offsets: # The image offsets for your story mode difficulty image. (Image path: 
   - 0
 ```
 </details>
+
+---
 
 ### D. Weeks Themselves
 Inside your mod folder at `data/weeks`, make a `.yaml` file with any name.
