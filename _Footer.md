@@ -1,1 +1,1 @@
-Written for EE v1.0.0
+Written for EE v1.1.0
