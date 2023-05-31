@@ -42,7 +42,7 @@ You can make a global script at `scripts/<yourcoolscriptname>.hxs`.
 
 You can make a song exclusive script in `songs/<songname>/scripts/<yourcoolscriptname>.hxs`.
 
-These scripts execute when the playstate
+These scripts execute when the playstate is active.
 
 ## Variables
 - `game`: The active playstate instance.
