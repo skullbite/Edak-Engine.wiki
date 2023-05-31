@@ -40,7 +40,7 @@ storyAssets: storyMenu/characters/campaign_menu_UI_characters # The path to the 
 anims: # only accepts the 2 animations listed below, "confirm" is optional.
   idle: BF idle dance white # the names for your animations 
   confirm: BF HEY!!
-x: 0 # WARNING: x and y are offsets, negative goes right or up, positive goes left or down.
+x: 0 # WARNING: x and y are offsets, negative goes right or down, positive goes left or up.
 y: -30
 scale: .9
 flipped: false
