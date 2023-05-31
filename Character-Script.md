@@ -7,6 +7,7 @@
 // required
 function create() {}
 // optional
+function getIcon() return "face";
 function createPost() {}
 function update(elapsed:Float) {}
 function dance() {}
@@ -42,6 +43,7 @@ If the `create` callback doesn't finish successfully, a bf will spawn in your ch
 - `create()`: This is where you create character.
 
 ### Optional
+- `getIcon()`: Used to fetch an icon if your character doesn't have one that matches.
 - `createPost()`: Called after the character class is created.
 - `update(elapsed:Float)`: Called every frame.
 - `dance()`: Called when the PlayState calls Character#dance. If used, it completely overrides the original dance function for the target character.
