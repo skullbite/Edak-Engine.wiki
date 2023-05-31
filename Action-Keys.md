@@ -1,5 +1,3 @@
-i don't think shortcuts is the right word but yayyy
-
 ## Global
 - `\` or `~`: Toggle FlxDebugger (debug only)
 - `-`: Decrease Game Volume
