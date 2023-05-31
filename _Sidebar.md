@@ -4,7 +4,7 @@
 - **[Filesystem Differences](https://github.com/Skullbite/Edak-Engine/wiki/Filesystem-Differences)**
 - **[Making Mods](https://github.com/Skullbite/Edak-Engine/wiki/Making-A-Mod)**
 - **[Caveats](https://github.com/Skullbite/Edak-Engine/wiki/Caveats)**
-- **[Shortcuts](https://github.com/Skullbite/Edak-Engine/wiki/Shortcuts)**
+- **[Action Keys](https://github.com/Skullbite/Edak-Engine/wiki/Action-Keys)**
 
 ## Scripts
 - **[General Info](https://github.com/Skullbite/Edak-Engine/wiki/General-Script-Data)**
