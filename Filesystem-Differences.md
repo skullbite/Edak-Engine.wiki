@@ -3,8 +3,8 @@ Compared to base game and some other engines, Edak Engine provides a slightly mo
 ## Unlocked Assets
 In this engine, the asset folder can read non-manifested files. (Any file in the game's filesystem)
 
-## Images
-Instead of `preload/images` and `shared/images` there's one unified `images` folder.
+## Shared and Preload
+Instead of `preload` and `shared`, each asset type has its own folder at the root of the directory.
 
 ## Songs
 Songs, charts, scripts and events can be unified in a single folder.
