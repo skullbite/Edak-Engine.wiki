@@ -1,4 +1,4 @@
-> This page will teach you how to build Edak Engine. If you're looking to get a ready-to-download build, please check [releases](https://github.com/Skullbite/Edak-Engine/releases/tag/nightly).
+> This page will teach you how to build Edak Engine. If you're looking to get a ready-to-download build, please check [releases](https://github.com/Skullbite/Edak-Engine/releases/).
 
 ## 1. Prerequisites 
 - [Haxe (Latest)](https://haxe.org/download/)
