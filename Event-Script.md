@@ -20,7 +20,7 @@ Global events can be made at `events/<coolname>.hxs`.
 Song exclusive events can be made at `songs/<songnamehere>/events/<coolname>.hxs`.
 
 Events are loaded in the following order:
-1. Song Events (song/*/events)
+1. Song Events (songs/*/events)
 2. Mod Events (mods/*/events) (if applicable)
 3. Asset Events (assets/events)
 
