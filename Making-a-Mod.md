@@ -54,6 +54,7 @@ framerate: 24
 Inside your mod folder at `data/difficulties`, make a `.yaml` file with any name.
 <details closed>
 <summary>Difficulty YAML Example</summary>
+
 ```yml
 color: 0xFF00FF00 # The text color of your difficulty.
 loadsDifferentSong: false # Whether or not this difficulty loads a different version of the target song. If true the game will look for Inst-<difficulty>.ogg and Voice-<difficulty>.ogg when loading the song.
