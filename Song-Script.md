@@ -62,15 +62,17 @@ There are a few variables in the PlayState that can be useful in your song scrip
 - `game.forceCutscene`: Bool, if true, the game will show song cutscenes, even if not in story mode.
 - `game.disableInput`: Bool, if true, the player's inputs will be disabled.
 - `game.camZooming`: Bool, if true, the camera will bump.
+- `game.doStrumIntro`: Bool, if false, the strums will not tween in, good for a custom intro or just repositioning strums.
 - `game.bopSpeed`: Int, bumps the camera every X beats. (default: 4)
 - `game.camBumpZoom`: Float, how hard the game camera bumps. (default: 0.015)
 - `game.hudBumpZoom`: Float, how hard the hud bumps. (default: 0.03)
+
 
 ## Useful game functions
 - `game.moveCam(target:Dynamic)`: Shortcut for moving the game camera, target can either be "bf", "gf", "dad" or an array with 2 floats.
 - `game.preloadEvent(eventName:String, value1:String, value2:String)`: Preloads an uncharted event.
 - `game.invokeEvent(eventName:String, value1:String, value2:String)`: Invokes an uncharted event.
-- `game.openDialogueBox(boxType:String, dialogue:Array<String>, callback:Void -> Void)`: Opens a [custom dialogue box](https://github.com/Skullbite/Edak-Engine/wiki/Stage-Script).
+- `game.openDialogueBox(boxType:String, dialogue:Array<String>, callback:Void -> Void)`: Opens a [custom dialogue box](https://github.com/Skullbite/Edak-Engine/wiki/Dialogue-Script).
 
 
 ## Callbacks (All Optional)
