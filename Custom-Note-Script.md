@@ -10,7 +10,7 @@ function update(elapsed:Float) {}
 </details>
 
 ## How to Use
-Make a custom note script at `custom-notes/<yourcoolnote>.hxs`, it's recommended you put your note assets somewhere in `images/strums` but anywhere in the `images` folder works.
+Make a custom note script at `custom-notes/<yourcoolnote>.hxs`, the name you choose is what will appear in the charting state. It's recommended you put your note assets somewhere in `images/strums` but anywhere in the `images` folder works.
 
 If you've set it up properly your custom note should appear in the charting state, under the Note Data tab.
 
