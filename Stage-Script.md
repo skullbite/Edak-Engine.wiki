@@ -40,6 +40,7 @@ Make your sprites and add them via the `add` function.
 
 ### Optional
 - `createPost()`: A function called after the stage, bf (`PlayState.bf`), gf (`PlayState.gf`) and dad (`PlayState.dad`) are created, recommended use of this callback would be repositioning characters.
+- `event(event:String, value1:String, value2:String)`: Called every time an event is invoked from the PlayState.
 - `stepHit(step:Int)`: Called every time a step is hit from the PlayState. Good for making background characters bop.
 - `beatHit(beat:Int)`: Called every time a beat is hit from the PlayState.
 - `sectionHit(section:Int)`: Called every time a section is hit from the PlayState.
