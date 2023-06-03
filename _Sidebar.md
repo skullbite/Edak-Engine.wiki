@@ -1,9 +1,9 @@
 ## General
 - **[Home](https://github.com/Skullbite/Edak-Engine/wiki)**
 - **[Building](https://github.com/Skullbite/Edak-Engine/wiki/Building)**
+- **[Caveats](https://github.com/Skullbite/Edak-Engine/wiki/Caveats)**
 - **[Filesystem Differences](https://github.com/Skullbite/Edak-Engine/wiki/Filesystem-Differences)**
 - **[Making Mods](https://github.com/Skullbite/Edak-Engine/wiki/Making-A-Mod)**
-- **[Caveats](https://github.com/Skullbite/Edak-Engine/wiki/Caveats)**
 - **[Action Keys](https://github.com/Skullbite/Edak-Engine/wiki/Action-Keys)**
 
 ## Scripts
