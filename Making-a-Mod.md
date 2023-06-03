@@ -56,7 +56,7 @@ Inside your mod folder at `data/difficulties`, make a `.yaml` file with any name
 <summary>Difficulty YAML Example</summary>
 
 ```yml
-color: 0xFF00FF00 # The text color of your difficulty.
+color: 0xFF00FF00 # The text color of your difficulty. Format with ARGB. (0xAARRGGBB)
 loadsDifferentSong: false # Whether or not this difficulty loads a different version of the target song. If true the game will look for Inst-<difficulty>.ogg and Voice-<difficulty>.ogg when loading the song.
 offsets: # The image offsets for your story mode difficulty image. (Image path: images/difficulties/<difficulty>)
   - 20
@@ -80,7 +80,7 @@ songs: # The songs for your week, match the names to the ones in your "songs" fo
   - Bopeebo
   - Fresh
   - DadBattle
-colors: # The colors for the freeplay background. If you're using the same color for all songs you only have to provide one, otherwise, provide the one for each song. Format in 0xAARRGGBB.
+colors: # The colors for the freeplay background. If you're using the same color for all songs you only have to provide one, otherwise, provide the one for each song. Format with ARGB. (0xAARRGGBB)
   - 0xfff191ba
 icons: # The icons for the freeplay state. Same premise as colors.
   - dad
