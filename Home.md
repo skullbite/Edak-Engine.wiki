@@ -7,7 +7,7 @@ Here, you can learn how to create mods using edak engine.
 
 - While the intention is to make it easier to soft code mods, this only applies to the PlayState.
 
-- This wiki doesn't go over every variable in the haxe classes it discusses. Take it upon yourself to look through the source code for all potential variables.
+- This wiki doesn't go over every variable in the game classes it discusses. Take it upon yourself to look through the source code for all potential variables.
 
 ## Available Builds
 Edak Engine v1.1.0 can be downloaded [here](https://github.com/Skullbite/Edak-Engine/releases/tag/1.1.0-EE).
