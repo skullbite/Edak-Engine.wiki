@@ -9,6 +9,8 @@ Here, you can learn how to create mods using edak engine.
 
 - This wiki doesn't go over every variable in the game classes it discusses. Take it upon yourself to look through the source code for all potential variables.
 
+- This engine wasn't built with consideration for non-desktop platforms, if you intend to compile the engine for a platform that isn't desktop, you may have to alter the source code to fix errors.
+
 ## Available Builds
 Edak Engine v1.1.0 can be downloaded [here](https://github.com/Skullbite/Edak-Engine/releases/tag/1.1.0-EE).
 
