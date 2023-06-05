@@ -11,5 +11,6 @@ Songs, charts, scripts and events can be unified in a single folder.
 
 - `songs/<songname>` is where you put your Inst and Voices, If you have an difficulties that load alternate songs add the according Inst and Vocals with the suffix `-<difficulty>` at the end of the file name. (ex. `Inst-erect.ogg`)
 - `songs/<songname>/charts` is where you put your charts for this song, the filenames of your charts should match a difficulty.
-- `songs/<songname>/scripts` is where you put scripts for this song exclusively.
-- `songs/<songname>/events` is where you put events for this song exclusively.
+- `songs/<songname>/scripts` is where you put scripts for this song exclusively. (optional)
+- `songs/<songname>/events` is where you put events for this song exclusively. (optional)
+
