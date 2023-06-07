@@ -14,6 +14,8 @@ Make a custom note script at `custom-notes/<yourcoolnote>.hxs`, the name you cho
 
 If you've set it up properly your custom note should appear in the charting state, under the Note Data tab.
 
+**Please note that custom notes with no graphics currently appear as regular notes in the charting state, it's recommended to make some graphical change for charting.**
+
 <img width="331" alt="image" src="https://github.com/Skullbite/Edak-Engine/assets/20869262/3f8f06f8-d06f-44d4-a2f1-33473ddabe98">
 
 
