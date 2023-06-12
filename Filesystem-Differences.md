@@ -7,7 +7,7 @@ In this engine, the assets folder can read non-manifested files. (any file in th
 Instead of `preload` and `shared`, each asset type has its own folder at the root of the `assets` directory.
 
 ## Songs
-Songs, charts, scripts and events can be unified in a single folder.
+Songs, charts, scripts and events are unified in a single folder.
 
 - `songs/<songname>` is where you put your Inst and Voices, If you have an difficulties that load alternate songs add the according Inst and Vocals with the suffix `-<difficulty>` at the end of the file name. (ex. `Inst-erect.ogg`)
 - `songs/<songname>/charts` is where you put your charts for this song, the filenames of your charts should match a difficulty.
