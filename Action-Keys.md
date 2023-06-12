@@ -1,5 +1,5 @@
 ## Global
-- `\` or `~`: Toggle FlxDebugger (debug only)
+- `\` `F2` `~`: Toggle FlxDebugger (debug only)
 - `-`: Decrease Game Volume
 - `+`: Increase Game Volume
 - `0`: Toggle Game Mute
