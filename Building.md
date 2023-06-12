@@ -3,6 +3,7 @@
 ## 1. Prerequisites 
 - [Haxe (Latest)](https://haxe.org/download/)
 - [Git](https://git-scm.com/)
+- [XCode (Only required on mac)](https://apps.apple.com/us/app/xcode/id497799835?mt=12)
 - Individual Components: "MSVC v142 - VS 2019 C++ x64/x86 build tools" and "Windows SDK (10.0.17763.0)"
   - *Only required if you're compiling on windows.*
   - Available in [Visual Studio Community 2019](https://visualstudio.microsoft.com/vs/older-downloads/).
