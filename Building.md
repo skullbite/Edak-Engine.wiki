@@ -38,6 +38,6 @@ haxelib run lime setup
 After everything is setup, run `lime build <windows/mac>` to start building your Edak Engine instance.
 
 ## Notes
-- The first time you build the game, it could take 20 minutes or longer. This is because it has to build each and every module for the game to use, any builds after that will generally compile much faster as they only rebuild edited files.
+- The first time you build the game, it could take 20-30 minutes or longer. This is because it has to build each and every module for the game to use, any builds after that will generally compile much faster as they only rebuild edited files.
 
 - If you intend on maintaining a source code of EE on github or anywhere else, be sure to [change the remote origin url](https://stackoverflow.com/questions/2432764/how-do-i-change-the-uri-url-for-a-remote-git-repository) before making commits.
