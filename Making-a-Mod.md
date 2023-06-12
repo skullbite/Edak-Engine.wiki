@@ -1,6 +1,6 @@
 > ### Notes
 > - Mod assets override regular assets in game; this means if you have if you have an `assets/images/icons/bf.png` and a `mods/*/images/icons/bf.png`, the mod path will be used.
-> - As of right now Edak Engine doesn't have a priority mod system. (Mods cannot override or interact with any part of non-PlayState related menus)
+> - As of right now, mods cannot override or interact with any part of non-PlayState related menus.
 > - A template of the mod folder structure can be found [here](https://github.com/Skullbite/Edak-Engine/tree/edak/example_mod) and downloaded with [this](https://download-directory.github.io).
  
 ## 1. Making your mod folder
