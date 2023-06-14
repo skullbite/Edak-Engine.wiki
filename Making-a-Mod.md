@@ -58,7 +58,7 @@ Inside your mod folder at `data/difficulties`, make a `.yaml` file with any name
 
 ```yml
 color: 0xFF00FF00 # The text color of your difficulty. Format with ARGB. (0xAARRGGBB)
-loadsDifferentSong: false # Whether or not this difficulty loads a different version of the target song. If true the game will look for Inst-<difficulty>.ogg and Voice-<difficulty>.ogg when loading the song.
+loadsDifferentSong: false # Whether or not this difficulty loads a different version of the target song. If true the game will look for Inst-<difficulty>.ogg and Voices-<difficulty>.ogg when loading the song.
 offsets: # The image offsets for your story mode difficulty image. (Image path: images/difficulties/<difficulty>)
   - 20
   - 0
