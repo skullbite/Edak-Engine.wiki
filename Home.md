@@ -3,7 +3,6 @@ Welcome to the Edak Engine wiki!
 Here, you can learn how to create mods using edak engine.
 
 ## Disclaimers
--
 - Edak Engine doesn't have any sort of built-in fleshed out editors for assisting in making scripts or anything like that. There are currently no plans to make editors for the engine.
 
 - While the intention is to make it easier to soft code mods, this only applies to the PlayState.
