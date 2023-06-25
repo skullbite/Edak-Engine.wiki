@@ -5,7 +5,7 @@
 ```hx
 function init() {
     name = "My Cool Event";
-    description = "A description for this cool event";
+    description = "A cool description for this cool event";
 }
 
 function createPost() {}
