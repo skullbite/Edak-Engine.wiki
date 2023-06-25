@@ -1,7 +1,7 @@
 Compared to base game and some other engines, Edak Engine provides a slightly more readable filesystem, migrating from that might be confusing so this guide will tell you the differences.
 
 ## Unlocked Assets
-In this engine, the assets folder can read non-manifested files. (any file in the game's filesystem)
+In this engine, the assets folder can read non-manifested files. (any file in the game's filesystem using `utils.Paths`)
 
 ## Shared and Preload
 Instead of `preload` and `shared`, each asset type has its own folder at the root of the `assets` directory.
