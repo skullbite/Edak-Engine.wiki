@@ -29,6 +29,7 @@ haxelib install openfl
 haxelib install lime
 haxelib install hxcodec 2.6.1
 haxelib install yaml
+haxelib install hscript
 haxelib install teascript
 haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 
