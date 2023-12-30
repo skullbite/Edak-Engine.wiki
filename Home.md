@@ -15,6 +15,3 @@ Here, you can learn how to create mods using edak engine.
 Edak Engine v1.1.0 can be downloaded [here](https://github.com/Skullbite/Edak-Engine/releases/tag/1.1.0-EE).
 
 For something more bleeding edge, look out for [nightly](https://github.com/Skullbite/Edak-Engine/releases/tag/nightly) builds of the engine.
-
-## Do me a favor
-If you use edak engine and encounter any bugs, please tell me in the issues or the [discord](https://discord.gg/AnmsVxDy79).
